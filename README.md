@@ -1,1 +1,1 @@
-# Customer-Churn-Prediction-System
+# A Telecom Comapny's customer churn prediction System
