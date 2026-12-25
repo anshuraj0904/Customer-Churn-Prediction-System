@@ -22,3 +22,115 @@ Such behavioural changes can indicate declining customer engagement, dissatisfac
 This project focuses on developing a machine learning-based system to identify and predict different forms of customer churn using historical customer data, behavioural patterns, subscription details, and service usage.
 
 The objective is to help telecommunications companies identify customers who are likely to churn, understand potential churn patterns, and take proactive measures to improve customer retention.
+
+
+## 5. Categorical Feature Overview
+
+The dataset contains several categorical features describing customer demographics, subscribed services, account preferences, and payment details.
+
+An initial examination of their frequency distributions reveals the following:
+
+### A. Customer Demographics
+- **Gender:** The dataset has a nearly balanced distribution of male (3,549) and female (3,483) customers.
+- **SeniorCitizen:** Represents whether a customer is a senior citizen (0 or 1).
+- **Partner:** 3,393 customers have a partner, while 3,639 do not.
+- **Dependents:** 2,099 customers have dependents, whereas 4,933 do not.
+
+### B. Services Subscribed
+- **PhoneService:** Most customers (6,352) have phone service.
+- **MultipleLines:** 2,967 customers have multiple lines, 3,385 do not, and 680 do not have phone service.
+- **InternetService:** Fiber optic (3,096) and DSL (2,416) are the two internet service types, while 1,520 customers do not have internet service.
+- **OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies:** These features describe the additional internet-related services subscribed to by customers. The dataset also distinguishes customers without internet service.
+
+### C. Account & Billing Preferences
+- **Contract:** Month-to-month contracts (3,875) are the most common, followed by two-year (1,685) and one-year contracts (1,472).
+- **PaperlessBilling:** 4,168 customers use paperless billing, compared to 2,864 who do not.
+- **PaymentMethod:** Electronic check (2,365) is the most frequently used payment method, followed by mailed check (1,604), bank transfer (1,542), and credit card (1,521).
+
+### Initial Observations
+- Gender distribution is relatively balanced.
+- A majority of customers do not have dependents.
+- Month-to-month contracts represent the largest contract category.
+- Electronic check is the most frequently used payment method.
+- Several internet-related service features contain a separate *No internet service* category, which is important to preserve during analysis.
+
+These observations describe the overall customer composition. Further analysis will investigate how these characteristics relate to customer churn.
+
+
+### Churn Class Distribution
+
+The target variable exhibits an imbalance between the two classes:
+
+- **Non-Churners:** 73.42%
+- **Churners:** 26.58%
+
+This indicates that the dataset contains a considerably higher proportion of non-churning customers than churning customers.
+
+The class imbalance will be addressed during the data preprocessing stage. Upsampling will be considered to increase the representation of the minority class and help the model learn from both classes more effectively.
+
+The appropriate resampling strategy will be evaluated before model training.
+
+
+We will address class imbalance during the preprocessing stage by developing two separate pipelines:
+
+- **Pipeline 1:** It will retain the original class distribution without applying any resampling technique.
+- **Pipeline 2:** This one will incorporate an upsampling technique to improve the representation of the minority class.
+
+And the, both pipelines will be evaluated and compared to understand the impact of upsampling on model performance.
+
+
+## Categorical Features vs Customer Churn
+
+The categorical features were analysed against the target variable, `Churn`, to understand how customer characteristics, subscribed services, and account preferences relate to customer attrition.
+
+### Key Observations
+
+**1. Customer Demographics**
+- Gender does not show any substantial difference in churn counts between male and female customers.
+- Customers without a partner or dependents appear more frequently among churners.
+
+**2. Senior Citizen Status:** Senior citizens account for a relatively higher proportion of churn cases compared to non-senior citizens, despite representing a smaller segment of the customer base.
+
+**3. Phone and Internet Services**
+- Phone service and multiple-line subscriptions do not show an immediately noticeable difference in churn counts.
+- Fiber optic internet customers account for a considerable proportion of churners.
+- Customers without Online Security or Tech Support have noticeably higher churn counts than customers subscribed to these services.
+- Online Backup and Device Protection also show differences in churn counts across subscription categories.
+
+**4. Streaming Services**
+- Streaming TV and Streaming Movies show relatively similar churn patterns across their respective subscription categories.
+
+**5. Contract and Billing Preferences**
+- Month-to-month contract customers account for the largest number of churners.
+- Customers with one-year and two-year contracts show considerably lower churn counts.
+- Paperless billing customers account for a higher number of churners.
+- Electronic check users have a noticeably higher churn count compared to customers using other payment methods.
+
+**6. Customer Tenure**
+- Customers with 1–12 months of tenure account for the highest number of churners.
+- Churn counts decrease progressively across the longer tenure groups.
+- Customers with 61–72 months of tenure show comparatively fewer churn cases.
+
+### Initial Findings
+
+The categorical analysis highlights contract type, tenure, internet service, payment method, and certain additional internet services as potentially important features for understanding customer churn.
+
+These observations will be investigated further during subsequent analyses. Since the comparisons above are based primarily on customer counts, they do not necessarily represent the churn rate within each category.
+
+
+
+## Correlation Analysis – Numerical Features
+
+A Pearson correlation analysis was performed to examine the linear relationships between the numerical features: `tenure`, `MonthlyCharges`, and `TotalCharges`.
+
+### Key Observations
+
+- **Tenure and TotalCharges (0.83):** A strong positive correlation was observed. However, this is an expected relationship rather than a particularly significant or surprising finding, since customers with longer tenures generally accumulate higher total charges over more billing periods. It is therefore a natural outcome of how these two features are related.
+
+- **MonthlyCharges and TotalCharges (0.65):** A moderately strong positive correlation was identified, suggesting that higher monthly charges are generally associated with higher accumulated total charges.
+
+- **Tenure and MonthlyCharges (0.25):** A relatively weak positive correlation was observed, indicating a limited linear relationship between these two features.
+
+### Initial Findings
+
+`tenure` and `TotalCharges` exhibit the strongest correlation among the numerical features, and that was expected. We'll look at more details while doing the tri/quad variate analysis.
