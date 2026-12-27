@@ -113,6 +113,9 @@ A Pearson correlation analysis was performed to examine the linear relationships
 
 `tenure` and `TotalCharges` exhibit the strongest correlation among the numerical features, which was expected. Their relationship will be examined further during multivariate analysis.
 
+
+![Heatmap Image][./images/Correlation_heatmap.png]
+
 ## 5. Numerical Features vs Customer Churn
 
 ### A. Tenure vs Customer Churn
@@ -166,6 +169,3 @@ The relationship between contract type, customer tenure, and churn was analysed 
 Contract type appears to have a strong relationship with customer churn. Month-to-month customers, particularly those with shorter tenures, exhibit considerably higher churn rates. In contrast, customers with longer contractual commitments demonstrate substantially lower churn rates.
 
 The combined analysis suggests that contract type and tenure provide useful information for understanding customer churn. However, these observations indicate associations rather than causal relationships, and combinations with relatively few customers should be interpreted cautiously.
-
-
-![Dummy Image](./images/dummy.png)
