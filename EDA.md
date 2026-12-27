@@ -164,10 +164,80 @@ The relationship between contract type, customer tenure, and churn was analysed 
 - **One-year Contracts:** Churn rates remain relatively stable across tenure groups, ranging from 0.08 to 0.14.
 - **Two-year Contracts:** These customers exhibit the lowest churn rates across all tenure groups, with observed rates remaining below 
 
-[!TenureGroup + Contract vs Churn](./images/TenureGroup_ContractVchurn.png)
+[!TenureGroup_Contract vs Churn](./images/TenureGroup_ContractVchurn.png)
 
-### Initial Findings
+
+**Initial Findings**
 
 Contract type appears to have a strong relationship with customer churn. Month-to-month customers, particularly those with shorter tenures, exhibit considerably higher churn rates. In contrast, customers with longer contractual commitments demonstrate substantially lower churn rates.
 
 The combined analysis suggests that contract type and tenure provide useful information for understanding customer churn. However, these observations indicate associations rather than causal relationships, and combinations with relatively few customers should be interpreted cautiously.
+
+### B. Internet Service and Monthly Charges vs Customer Churn
+
+The relationship between internet service type, monthly charges, and customer churn was analysed to understand how service categories and their associated charges relate to churn behaviour.
+
+**Key Observations**
+
+- **Internet Service:** Fiber optic customers exhibit the highest churn rate (0.4189), followed by DSL customers (0.1900). Customers without internet service have the lowest churn rate (0.0743).
+- **Monthly Charges:** Fiber optic customers have considerably higher monthly charges than DSL customers and those without internet service.
+- **Within-category Comparison:** Interestingly, churners exhibit lower median monthly charges than non-churners across all three internet service categories.
+- **DSL Customers:** The median monthly charge is 60.20 for non-churners and 49.08 for churners.
+- **Fiber optic Customers:** The corresponding medians are 93.93 and 88.13, respectively.
+- **No Internet Service:** Both groups have nearly identical median monthly charges (21.13 and 20.37).
+
+**Initial Findings**
+
+Fiber optic customers demonstrate the highest churn rate and also have the highest monthly charges. However, within each internet service category, churners have lower median monthly charges than non-churners.
+
+This indicates that the relationship between monthly charges and customer churn varies when customers are examined within their respective internet service categories. The observed differences represent associations and should not be interpreted as evidence of causation.
+
+
+### C. Senior Citizen Status and Contract Type vs Customer Churn
+
+The relationship between Senior Citizen status, contract type, and customer churn was analysed to investigate whether churn behaviour across different contract types varies between senior and non-senior customers.
+
+**Key Observations**
+
+- **Contract Type:** Month-to-month customers exhibit the highest churn rates across both Senior Citizen groups. One-year and two-year contract customers demonstrate considerably lower churn rates.
+- **Senior Citizen Status:** Senior citizens consistently exhibit higher churn rates than non-senior citizens across all three contract types.
+- **Month-to-month Contracts:** Senior citizens have a churn rate of 0.55, compared to 0.40 among non-senior citizens. This is the highest churn rate observed across all six combinations.
+- **Longer Contracts:** Churn rates are considerably lower among customers with one-year and two-year contracts, irrespective of Senior Citizen status.
+- **Lowest Churn:** Non-senior citizens with two-year contracts exhibit the lowest churn rate (0.03), closely followed by senior citizens with two-year contracts (0.04).
+
+**Initial Findings**
+
+Contract type appears to have a strong relationship with customer churn, with longer contractual commitments associated with lower churn rates. Additionally, senior citizens exhibit consistently higher churn rates than non-senior citizens within each contract category.
+
+The combined analysis suggests that senior citizens on month-to-month contracts represent a customer segment with particularly high churn incidence.
+
+However, combinations with relatively few churn cases, particularly senior citizens with two-year contracts, should be interpreted cautiously. These observations indicate associations rather than causal relationships.
+
+
+<!-- [!seniorcitizen_contract vs Churn](./images/Seniorcitizen_ContractVchrun.png) -->
+<img src="./images/Seniorcitizen_ContractVchrun.png" alt="Dummy Image" width="80%">
+
+
+### D. Payment Method and Contract Type vs Customer Churn
+
+The relationship between payment method, contract type, and customer churn was analysed to investigate how payment preferences and contractual commitments jointly relate to churn behaviour.
+
+**Key Observations**
+
+- **Contract Type:** Across all payment methods, month-to-month customers consistently exhibit the highest churn rates, followed by one-year and two-year contract customers.
+- **Payment Method:** Electronic check users exhibit higher churn rates than customers using other payment methods across all three contract types.
+- **Highest Churn:** Customers using electronic checks with month-to-month contracts exhibit the highest churn rate (0.54).
+- **Electronic Check Users:** Even among customers with longer contractual commitments, electronic check users demonstrate comparatively higher churn rates, with rates of 0.18 for one-year contracts and 0.08 for two-year contracts.
+- **Automatic Payments:** Customers using automatic bank transfers and credit cards exhibit relatively similar and lower churn rates compared to electronic check users across all contract types.
+- **Lowest Churn:** Customers using mailed checks with two-year contracts exhibit the lowest observed churn rate (0.01).
+
+**Initial Findings**
+
+Contract type and payment method both appear to have strong relationships with customer churn. Month-to-month contracts consistently exhibit higher churn rates, while electronic check users demonstrate comparatively higher churn rates irrespective of contract duration.
+
+The combined analysis identifies customers using electronic checks with month-to-month contracts as a particularly high-churn segment. In contrast, customers with longer contractual commitments and payment methods other than electronic checks generally exhibit lower churn rates.
+
+These observations indicate associations rather than causal relationships. Combinations with relatively few churn cases should also be interpreted cautiously.
+
+
+<img src="./images/PaymentMethod_ContractVchurn.png" alt="dummy.png" width="60%>
