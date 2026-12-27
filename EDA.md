@@ -114,7 +114,7 @@ A Pearson correlation analysis was performed to examine the linear relationships
 `tenure` and `TotalCharges` exhibit the strongest correlation among the numerical features, which was expected. Their relationship will be examined further during multivariate analysis.
 
 
-![Heatmap Image][./images/Correlation_heatmap.png]
+![Heatmap Image](./images/Correlation_heatmap.png)
 
 ## 5. Numerical Features vs Customer Churn
 
@@ -162,7 +162,9 @@ The relationship between contract type, customer tenure, and churn was analysed 
 - **Contract Type:** Month-to-month customers consistently exhibit higher churn rates than customers on one-year or two-year contracts across all tenure groups.
 - **Month-to-month Contracts:** Churn rates generally decline with increasing tenure, from 0.51 in the 1–12 month group to 0.22 in the 61–72 month group.
 - **One-year Contracts:** Churn rates remain relatively stable across tenure groups, ranging from 0.08 to 0.14.
-- **Two-year Contracts:** These customers exhibit the lowest churn rates across all tenure groups, with observed rates remaining below 0.04.
+- **Two-year Contracts:** These customers exhibit the lowest churn rates across all tenure groups, with observed rates remaining below 
+
+[!TenureGroup + Contract vs Churn](./images/TenureGroup_ContractVchurn.png)
 
 ### Initial Findings
 
