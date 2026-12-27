@@ -134,3 +134,34 @@ A Pearson correlation analysis was performed to examine the linear relationships
 ### Initial Findings
 
 `tenure` and `TotalCharges` exhibit the strongest correlation among the numerical features, and that was expected. We'll look at more details while doing the tri/quad variate analysis.
+
+
+### Tenure vs Customer Churn
+
+The boxplot tells the difference in tenure distributions between churners and non-churners.
+
+- **Non-Churning Customers:** Have a considerably higher median tenure of approximately 38 months.
+- **Churning Customers:** Have a much lower median tenure of approximately 10 months, with most customers concentrated in the lower tenure range.
+
+This suggests that customers with shorter tenures exhibit a higher tendency to churn, while longer-tenured customers generally demonstrate greater retention.
+
+A few long-tenured customers are also observed among the churners, indicating that churn is not exclusive to newly acquired customers.
+
+
+### MonthlyCharges vs Customer Churn
+
+The numerical summary reveals a few noticeable differences in monthly charges between churners and non-churners. A few of those are:
+
+- **Mean Monthly Charges:** Churning customers have a higher average monthly charge (74.44) compared to non-churning customers (61.31).
+- **Median Monthly Charges:** The median is also higher among churners (79.65) than non-churners (64.45).
+- **First Quartile:** The first quartile for churners (56.15) is considerably higher than that of non-churners (25.10).
+
+These observations suggest that customers with higher monthly charges exhibit a greater tendency to churn. However, the distributions overlap, indicating that monthly charges alone cannot explain customer churn.
+
+### TotalCharges vs Customer Churn
+
+Churning customers exhibit considerably lower mean and median total charges compared to non-churning customers.
+
+However, this observation is largely expected given the shorter tenure of churning customers. Since `TotalCharges` represents accumulated charges over the subscription period, customers with shorter tenures generally accumulate lower total charges.
+
+Therefore, this finding is closely related to the previously observed relationship between `tenure` and `Churn`, rather than an entirely independent observation.
