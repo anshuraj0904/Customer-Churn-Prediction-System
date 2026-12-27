@@ -164,7 +164,7 @@ The relationship between contract type, customer tenure, and churn was analysed 
 - **One-year Contracts:** Churn rates remain relatively stable across tenure groups, ranging from 0.08 to 0.14.
 - **Two-year Contracts:** These customers exhibit the lowest churn rates across all tenure groups, with observed rates remaining below 
 
-[!TenureGroup_Contract vs Churn](./images/TenureGroup_ContractVchurn.png)
+![TenureGroup_Contract vs Churn](./images/TenureGroup_ContractVchurn.png)
 
 
 **Initial Findings**
@@ -214,8 +214,7 @@ The combined analysis suggests that senior citizens on month-to-month contracts 
 However, combinations with relatively few churn cases, particularly senior citizens with two-year contracts, should be interpreted cautiously. These observations indicate associations rather than causal relationships.
 
 
-<!-- [!seniorcitizen_contract vs Churn](./images/Seniorcitizen_ContractVchrun.png) -->
-<img src="./images/Seniorcitizen_ContractVchrun.png" alt="Dummy Image" width="80%">
+![SeniorCitizen_Contract v Churn](./images/Seniorcitizen_ContractVchrun.png)
 
 
 ### D. Payment Method and Contract Type vs Customer Churn
@@ -240,4 +239,59 @@ The combined analysis identifies customers using electronic checks with month-to
 These observations indicate associations rather than causal relationships. Combinations with relatively few churn cases should also be interpreted cautiously.
 
 
-<img src="./images/PaymentMethod_ContractVchurn.png" alt="dummy.png" width="60%>
+![PayementMethod_Contract v Churn](./images/PaymentMethod_ContractVchurn.png)
+
+
+### E. Online Security and Tech Support vs Customer Churn
+
+The relationship between Online Security, Tech Support, and customer churn was analysed to investigate how the availability of these additional services jointly relates to churn behaviour.
+
+**Key Observations**
+
+- **Neither Service:** Customers without Online Security and Tech Support exhibit the highest churn rate (0.49), with nearly half of the customers in this group churning.
+- **One Service:** Customers subscribing to only one of these services exhibit relatively similar churn rates, with 0.22 for customers having Tech Support and 0.21 for customers having Online Security.
+- **Both Services:** Customers subscribing to both Online Security and Tech Support exhibit a considerably lower churn rate (0.09).
+- **No Internet Service:** Customers without internet service demonstrate a churn rate of 0.07, the lowest among all combinations.
+
+**Initial Findings**
+
+Customers without Online Security and Tech Support demonstrate substantially higher churn rates than those subscribing to both services. Having either one of these services is also associated with lower churn rates compared to having neither.
+
+These observations suggest that Online Security and Tech Support, particularly when considered together, provide useful information for understanding customer churn. However, the observed relationships indicate associations rather than causal effects.
+
+![TechSupport_OnlineScurity vs Churn](./images/OnlineSec_TechSupportVchurn.png)
+
+
+
+### F. Partner and Dependents vs Customer Churn
+
+The relationship between partner status, dependent status, and customer churn was analysed to understand how family-related characteristics jointly relate to churn behaviour.
+
+**Key Observations**
+
+- **Neither Partner nor Dependents:** Customers without a partner and dependents exhibit the highest churn rate (0.34).
+- **Dependents:** Customers with dependents exhibit lower churn rates than those without dependents, irrespective of their partner status.
+- **Partner Status:** Customers having a partner demonstrate lower churn rates than those without a partner across both dependent categories.
+- **Lowest Churn:** Customers having both a partner and dependents exhibit the lowest churn rate (0.14).
+
+**Initial Findings**
+
+Customers without a partner or dependents demonstrate comparatively higher churn rates. In contrast, customers having both a partner and dependents exhibit the lowest churn rate.
+
+The combined analysis suggests that partner and dependent status provide useful information for understanding customer churn. However, these observations indicate associations rather than causal relationships.
+
+![Partner_Dependent vs Churn](./images/Partner_DependentVchurn.png)
+
+
+### G. Tenure, Monthly Charges and Customer Churn
+
+The combined analysis of tenure and monthly charges reveals the following patterns:
+
+- **Higher churn among newer customers:** Customers with shorter tenure generally exhibit higher churn rates across monthly charge groups.
+- **Monthly charges and churn:** Within most tenure groups, higher monthly charges are associated with higher churn rates. This pattern is particularly evident among customers with shorter tenure.
+- **Interaction between tenure and monthly charges:** The association between monthly charges and churn varies across tenure groups. Customers with short tenure and high monthly charges exhibit the highest churn rate (0.76), while the rate is considerably lower among long-tenure customers in the same charge group (0.12).
+- **Higher charges among long-tenure customers:** Even among customers with 61–72 months of tenure, the high monthly charge group shows a relatively higher churn rate than the other charge groups.
+
+Overall, shorter tenure and higher monthly charges, particularly when occurring together, are associated with greater customer churn. These findings indicate that the relationship between monthly charges and churn should be considered alongside customer tenure rather than in isolation.
+
+![Tenure_MonthlyCharges vs Churn](./images/Tenure_MonthlyChargesVchurn.png)
